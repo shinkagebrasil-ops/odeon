@@ -1,0 +1,17 @@
+{
+  "name": "SHIN KAGE CRIPTO",
+  "short_name": "Shin Kage Cripto",
+  "description": "Rádio Tático Seguro com Criptografia End-to-End",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSI4MCIgZmlsbD0iI2JmMTMxMyIvPjx0ZXh0IHg9IjI1NiIgeT0iMzIwIiBmaWxsPSJ3aGl0ZSIgZm9udC1zaXplPSIyMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTeXN0ZW0tVUkiPkNIPC90ZXh0Pjwvc3ZnPg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
